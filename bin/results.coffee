@@ -123,7 +123,8 @@ class TestRunner
 
   write_result: (status, test_cases = [], message = "") ->
     result = 
-      version: 3
+      features:
+        tests: ["results_per_test", "task_ids"]
       status: status
       tests: test_cases
       message: message if message isnt ""
